@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+
+body,
+html,
+#root {
+  margin: 0;
+  padding: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  min-height: 100vh;
+}
+
+/* Nền chuyển màu mượt mà, lãng mạn */
+.romantic-bg {
+  background: linear-gradient(-45deg, #ffecd2, #fcb69f, #ff9a9e, #fecfef);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  min-height: 100vh;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Hiệu ứng kính mờ cho các khung nhập liệu */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.8) !important;
+  border-radius: 24px !important;
+  box-shadow: 0 10px 40px 0 rgba(252, 182, 159, 0.3) !important;
+}
+
+/* Trang giấy hiển thị bài thơ */
+.poem-paper {
+  background-color: #fffdf8 !important;
+  background-image: radial-gradient(#f7d7d7 1px, transparent 1px);
+  background-size: 20px 20px;
+  border-radius: 20px !important;
+  border: 2px dashed #fcb69f !important;
+  box-shadow: 0 8px 25px rgba(252, 182, 159, 0.15) !important;
+  padding: 20px;
+}
+
+/* Trình bày thơ mộng */
+.poem-text {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 18px;
+  line-height: 2.2;
+  color: #5c3a21; /* Nâu ấm thay vì đen tuyền */
+  white-space: pre-wrap;
+  text-align: center; /* Căn giữa cho giống các tập thơ */
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* Nút bấm nổi bật (Wow button) */
+.romantic-btn {
+  background: linear-gradient(
+    45deg,
+    #ff9a9e 0%,
+    #fecfef 99%,
+    #fecfef 100%
+  ) !important;
+  border: none !important;
+  color: #7b435b !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px;
+  border-radius: 30px !important;
+  transition: all 0.3s ease;
+}
+
+.romantic-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 154, 158, 0.5) !important;
+  color: #5c3a21 !important;
+}
+
+/* Tùy chỉnh phần Header */
+.transparent-header {
+  background: transparent !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 20px !important;
+  height: auto !important;
+  border-bottom: none !important;
+}
